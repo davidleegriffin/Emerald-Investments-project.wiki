@@ -6,13 +6,13 @@ Users can click on an individual stock for details/news.
 
 ***
 
-
+##[Features List](https://github.com/davidleegriffin/solo-project-one/wiki/Features-List)
 List of features needed for the minimum viable product, MVP.
-[Features List](https://github.com/davidleegriffin/solo-project-one/wiki/Features-List)
+
 
 
 ***
 
 
-[Database Schema](https://github.com/davidleegriffin/solo-project-one/wiki/Database-Schema)
+##[Database Schema](https://github.com/davidleegriffin/solo-project-one/wiki/Database-Schema)
 visualization of database tables and their relations to each other and the user.
